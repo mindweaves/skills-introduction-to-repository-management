@@ -1,0 +1,13 @@
+# Core functionality - changes here should be rare!
+/src/app.py                   @mindweaves
+/src/backend/database.py      @mindweaves
+/src/backend/routers/auth.py  @mindweaves
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/   @mindweaves
+
+
+
+
+
+
